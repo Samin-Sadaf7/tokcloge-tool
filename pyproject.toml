@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokclone"
+version = "0.1.0"
+description = "Token-based clone and duplication detector for Python codebases"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name="Your Name", email="you@example.com"}]
+keywords = ["clone-detection", "code-duplication", "software-metrics", "static-analysis"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Quality Assurance",
+  "Intended Audience :: Developers"
+]
+
+[project.scripts]
+tokclone = "tokclone.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["tokclone"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
